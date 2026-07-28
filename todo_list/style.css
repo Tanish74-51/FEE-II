@@ -1,0 +1,186 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Tahoma, Verdana, sans-serif;
+}
+
+body{
+    background:#bdbdbd;
+    padding:30px;
+}
+
+#todo{
+    width:520px;
+    margin:40px auto;
+    background:#d4d0c8;
+
+    border-top:2px solid #ffffff;
+    border-left:2px solid #ffffff;
+    border-right:2px solid #7b7b7b;
+    border-bottom:2px solid #7b7b7b;
+
+    box-shadow:2px 2px 5px rgba(0,0,0,.25);
+}
+
+.heading{
+    background:#0a4ea5;
+    color:white;
+    padding:8px 12px;
+    font-size:17px;
+    font-weight:bold;
+}
+
+.input-area{
+    display:flex;
+    gap:8px;
+    padding:12px;
+    border-bottom:1px solid #9c9c9c;
+}
+
+.input-area input{
+    flex:1;
+    padding:6px 8px;
+    border:1px solid #7b7b7b;
+    background:white;
+    font-size:14px;
+}
+
+.input-area input:focus{
+    outline:none;
+}
+
+button{
+    padding:6px 12px;
+    font-size:13px;
+    cursor:pointer;
+    border:1px solid;
+    transition:background .15s;
+}
+
+/* Add Button */
+
+.input-area button{
+    background:#d8e8ff;
+    border-color:#5b82a7;
+}
+
+.input-area button:hover{
+    background:#c4dbfb;
+}
+
+/* Todo List */
+
+.todo-list{
+    padding:10px;
+}
+
+.todo-item{
+    background:#efefef;
+    border:1px solid #9a9a9a;
+    padding:10px;
+    margin-bottom:8px;
+}
+
+.todo-item:last-child{
+    margin-bottom:0;
+}
+
+.todo-item p{
+    font-size:15px;
+    color:#000;
+    margin-bottom:10px;
+    word-break:break-word;
+}
+
+.todo-item input{
+    width:100%;
+    padding:6px;
+    border:1px solid #7b7b7b;
+    background:white;
+    font-size:14px;
+    margin-bottom:10px;
+}
+
+.actions{
+    display:flex;
+    gap:6px;
+}
+
+/* Buttons */
+
+.done{
+    background:#b8ddb4;
+    border-color:#6b9365;
+}
+
+.done:hover{
+    background:#abd4a7;
+}
+
+.edit{
+    background:#f5e5a6;
+    border-color:#b69741;
+}
+
+.edit:hover{
+    background:#edd97d;
+}
+
+.delete{
+    background:#e4b0b0;
+    border-color:#9c5c5c;
+}
+
+.delete:hover{
+    background:#d89c9c;
+}
+
+.save{
+    background:#a9ccec;
+    border-color:#6489ad;
+}
+
+.save:hover{
+    background:#98bfe3;
+}
+
+button:active{
+    transform:translateY(1px);
+}
+
+/* Completed task */
+
+.todo-item.completed{
+    background:#dddddd;
+}
+
+.todo-item.completed p{
+    text-decoration:line-through;
+    color:#666;
+}
+
+@media (max-width:600px){
+
+    body{
+        padding:10px;
+    }
+
+    #todo{
+        width:100%;
+        margin:0;
+    }
+
+    .input-area{
+        flex-direction:column;
+    }
+
+    .actions{
+        flex-wrap:wrap;
+    }
+
+    .actions button{
+        flex:1;
+    }
+
+}
